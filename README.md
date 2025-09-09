@@ -1,2 +1,2 @@
 # FITMIND
-It is a Wellness app for body and mind to keep one self Healthy 
+It is a Wellness website for body and mind to keep one self Healthy 
